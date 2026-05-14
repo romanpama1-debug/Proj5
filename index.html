@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSUN Map Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <script async
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAwn6WL83QC0MCidYWrtrYr_mOCLGRTu0Y&callback=initMap">
+    </script>
+</head>
+<body>
+
+    <main class="game-container">
+        <section class="sidebar">
+            <h1>CSUN Map Quiz</h1>
+            <p>Double click on the map to guess the location.</p>
+
+            <h2 id="question">Loading...</h2>
+
+            <p id="message">Make your first guess.</p>
+
+            <p class="score">
+                Correct: <span id="correct-score">0</span> |
+                Incorrect: <span id="wrong-score">0</span>
+            </p>
+
+            <button id="restart">Restart Quiz</button>
+
+            <div id="final-result"></div>
+
+            <p class="score">Time: <span id="timer">00</span>s</p>
+
+            <p class="score">Best Score: <span id="best-score">0</span></p>
+
+            <p class="score">Question: <span id="question-count">1</span>/5</p>
+
+            <p class="score">Accuracy: <span id="accuracy">100</span>%</p>
+        </section>
+
+        <section id="map"></section>
+    </main>
+
+</body>
+</html>
